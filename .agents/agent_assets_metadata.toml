@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "DIROov2k06S75JDwu-C1z"
+uri = "file://artifacts/brs-website/public/hero.png"
+type = "image"
+title = "Dramatic gym hero background"
+
+[[generated]]
+id = "Sjd4RZlPenDyqwHr7IUZO"
+uri = "file://artifacts/brs-website/public/about-gym.png"
+type = "image"
+title = "Premium gym interior"
+
+[[generated]]
+id = "_0UuC55yAL0bq_-chX2ao"
+uri = "file://artifacts/brs-website/public/transformation1.png"
+type = "image"
+title = "Fitness transformation 1"
+
+[[generated]]
+id = "m6ZTeRGEMJILDNd34qmMq"
+uri = "file://artifacts/brs-website/public/transformation2.png"
+type = "image"
+title = "Fitness transformation 2"
+
+[[generated]]
+id = "PKscI_R66mzirP3DlQHYr"
+uri = "file://artifacts/brs-website/public/social1.png"
+type = "image"
+title = "Instagram gym post 1"
+
+[[generated]]
+id = "gu0iiY8wN5G1lnzPDamoj"
+uri = "file://artifacts/brs-website/public/social2.png"
+type = "image"
+title = "Instagram gym post 2"
+
+[[generated]]
+id = "6gpbNo0O393LLgcB1hqSS"
+uri = "file://artifacts/brs-website/public/social3.png"
+type = "image"
+title = "Instagram gym post 3"
